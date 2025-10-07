@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Antalya Luxury Property | Buy, Sell & Invest | TurkishClassified.com</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="description" content="Discover Antalya's finest properties. Explore luxury apartments, villas, mansions, and land for sale. Invest in Antalya's exclusive real estate with Turkish Classified.">
+  <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,400|Montserrat:400,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --lux-bg: #161616;
+      --lux-bg-gradient: linear-gradient(120deg, #1e1e1e 0%, #23232a 100%);
+      --lux-gold: #d4af37;
+      --lux-gold-light: #f9e5a8;
+      --lux-gold-dark: #a68d2c;
+      --lux-white: #f5f5f5;
+      --lux-text: #dedede;
+      --lux-accent: #7b6a47;
+      --lux-shadow: 0 8px 32px rgba(40, 30, 10, 0.12);
+    }
+    body {
+      margin: 0;
+      background: var(--lux-bg-gradient);
+      color: var(--lux-text);
+      font-family: 'Montserrat', Arial, sans-serif;
+      font-size: 1.1rem;
+      letter-spacing: 0.03em;
+    }
+    .hero {
+      background: linear-gradient(115deg, rgba(20,20,20,0.92) 70%, var(--lux-gold-dark) 100%);
+      color: var(--lux-gold);
+      text-align: center;
+      padding: 80px 0 60px 0;
+      box-shadow: var(--lux-shadow);
+      position: relative;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.7rem;
+      margin-bottom: 14px;
+      letter-spacing: 3px;
+      color: var(--lux-gold-light);
+      text-shadow: 0 2px 8px #000;
+    }
+    .hero p {
+      color: var(--lux-gold);
+      font-size: 1.25rem;
+      margin-bottom: 31px;
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.7;
+      text-shadow: 0 1px 6px #111;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--lux-gold);
+      color: var(--lux-bg);
+      font-size: 1.13rem;
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 16px 44px;
+      letter-spacing: 1.5px;
+      text-decoration: none;
+      box-shadow: 0 2px 10px rgba(212, 175, 55, 0.18);
+      margin-top: 20px;
+      transition: background 0.23s, color 0.23s;
+      border: none;
+    }
+    .cta:hover {
+      background: var(--lux-gold-dark);
+      color: var(--lux-gold-light);
+    }
+    nav {
+      background: #181818;
+      padding: 16px 0 13px 0;
+      text-align: center;
+      border-bottom: 1px solid #252525;
+    }
+    nav a {
+      color: var(--lux-gold-light);
+      text-decoration: none;
+      margin: 0 21px 0 0;
+      font-size: 1.09rem;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      transition: color 0.23s;
+      padding: 2px 0;
+      border-bottom: 2px solid transparent;
+    }
+    nav a:last-child { margin-right: 0;}
+    nav a:hover {
+      color: var(--lux-gold);
+      border-bottom: 2px solid var(--lux-gold);
+    }
+    .container {
+      max-width: 1200px;
+      margin: 55px auto 0 auto;
+      padding: 0 20px;
+    }
+    .section {
+      background: rgba(30,29,28,0.97);
+      border-radius: 18px;
+      box-shadow: var(--lux-shadow);
+      margin-bottom: 44px;
+      padding: 42px 42px 34px 42px;
+      border: 1.5px solid rgba(212,175,55,0.07);
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      color: var(--lux-gold-light);
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 19px;
+      letter-spacing: 2px;
+      text-align: left;
+    }
+    .properties-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 28px;
+      margin-bottom: 18px;
+    }
+    .property-card {
+      background: linear-gradient(135deg, #201f1c 70%, #28221e 100%);
+      border: 1.5px solid var(--lux-accent);
+      border-radius: 14px;
+      color: var(--lux-text);
+      box-shadow: 0 4px 22px rgba(0,0,0,0.15);
+      padding: 22px 18px 18px 18px;
+      text-align: center;
+      transition: box-shadow 0.20s, border 0.20s;
+      min-height: 210px;
+      position: relative;
+    }
+    .property-card:hover {
+      border-color: var(--lux-gold);
+      box-shadow: 0 4px 40px rgba(212,175,55,0.14);
+      z-index: 2;
+    }
+    .property-card h3 {
+      color: var(--lux-gold-light);
+      font-size: 1.18rem;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+      letter-spacing: 1.1px;
+    }
+    .property-card p {
+      font-size: 1.04rem;
+      color: #e1c97a;
+      margin-bottom: 9px;
+      margin-top: 0;
+    }
+    .property-card a {
+      display: inline-block;
+      color: var(--lux-gold);
+      background: #23221e;
+      padding: 6px 22px;
+      border-radius: 12px;
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1.2px solid var(--lux-gold-dark);
+      margin-top: 9px;
+      box-shadow: 0 2px 10px rgba(212, 175, 55, 0.09);
+      transition: background 0.15s, color 0.15s;
+    }
+    .property-card a:hover {
+      background: var(--lux-gold);
+      color: #23221e;
+      border-color: var(--lux-gold-light);
+    }
+    .lux-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 15px 0;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .lux-list li {
+      background: #28221e;
+      color: var(--lux-gold-light);
+      border-radius: 17px;
+      padding: 8px 23px;
+      font-size: 1.09rem;
+      font-weight: 600;
+      margin: 0 14px 10px 0;
+      box-shadow: 0 1px 6px rgba(212,175,55,0.06);
+      border: 1.2px solid var(--lux-gold-dark);
+      display: flex; align-items: center; gap: 7px;
+    }
+    .why-antalya {
+      background: linear-gradient(120deg, #23232a 80%, #1e1e1e 100%);
+      color: var(--lux-gold-light);
+      border-radius: 13px;
+      padding: 35px 28px 28px 28px;
+      font-size: 1.17rem;
+      margin-bottom: 36px;
+      border: 1.5px solid rgba(212,175,55,0.08);
+    }
+    .why-antalya h2 {
+      color: var(--lux-gold);
+      margin-bottom: 14px;
+      font-size: 1.21rem;
+      font-family: 'Playfair Display', serif;
+    }
+    .why-antalya ul {
+      margin: 0; padding-left: 18px;
+    }
+    .how-works {
+      background: #181818;
+      color: var(--lux-gold-light);
+      border-radius: 13px;
+      padding: 30px 23px 20px 23px;
+      margin-bottom: 36px;
+      border: 1.2px solid rgba(212,175,55,0.08);
+    }
+    .how-works h2 {
+      color: var(--lux-gold-light);
+      margin-bottom: 12px;
+      font-size: 1.19rem;
+      font-family: 'Playfair Display', serif;
+    }
+    .how-works ol {
+      margin: 0; padding-left: 22px;
+    }
+    .faq {
+      background: #23232a;
+      border-radius: 13px;
+      padding: 28px 22px 18px 22px;
+      margin-bottom: 29px;
+      border: 1.2px solid rgba(212,175,55,0.09);
+    }
+    .faq h2 {
+      color: var(--lux-gold);
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      margin-bottom: 17px;
+    }
+    .faq-item {
+      margin-bottom: 15px;
+      font-size: 1.06rem;
+    }
+    .faq-item strong {
+      color: var(--lux-gold-light);
+    }
+    .contact-box {
+      background: linear-gradient(110deg, #181818 75%, var(--lux-gold-dark) 100%);
+      color: var(--lux-gold-light);
+      border-radius: 16px;
+      padding: 45px 19px 33px 19px;
+      text-align: center;
+      margin: 48px 0 0 0;
+      border: 1.5px solid rgba(212,175,55,0.13);
+    }
+    .contact-box h2 {
+      margin-bottom: 10px;
+      font-size: 1.23rem;
+      color: var(--lux-gold-light);
+      font-family: 'Playfair Display', serif;
+    }
+    .contact-info {
+      font-size: 1.15rem;
+      margin-bottom: 7px;
+    }
+    .contact-links a {
+      color: var(--lux-gold-light);
+      font-weight: 600;
+      text-decoration: underline;
+      margin: 0 10px;
+      font-size: 1.08rem;
+      transition: color 0.2s;
+    }
+    .contact-links a:hover {
+      color: var(--lux-gold);
+      background: #181818;
+      padding: 2px 9px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #181818;
+      color: var(--lux-gold);
+      text-align: center;
+      padding: 22px 0 11px 0;
+      font-size: 1.01rem;
+      margin-top: 40px;
+      border-top: 1.5px solid rgba(212,175,55,0.09);
+      letter-spacing: 1px;
+    }
+    @media (max-width: 800px) {
+      .properties-grid { grid-template-columns: 1fr; }
+      .container { padding: 0 7px; }
+      .section, .why-antalya, .how-works, .faq { padding: 15px 4px; }
+    }
+    @media (max-width: 540px) {
+      .hero h1 { font-size: 1.25rem; }
+      .section-title { font-size: 1.13rem; }
+      .cta { font-size: 0.97rem; }
+      nav a { font-size: 0.97rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Antalya Luxury Property</h1>
+    <p>Discover a curated collection of Antalya’s most exclusive homes, villas, mansions, and investment projects.<br>
+      Live the Mediterranean dream or grow your wealth in Turkey’s most prestigious destination.<br>
+      <span style="color:var(--lux-gold-light);font-size:1.55rem;">&#9733;&#9733;&#9733;</span>
+    </p>
+    <a class="cta" href="#contact">Request Private Consultation</a>
+  </div>
+  <nav>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale">All Properties</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/apartment">Apartments</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/house">Houses</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/villa">Villas</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/farm-house">Farm Houses</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/mansion">Mansions</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/holiday-home">Holiday Homes</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/projects">Projects</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale/land">Land</a>
+  </nav>
+  <div class="container">
+    <section class="section">
+      <div class="section-title">A World of Luxury Real Estate Awaits</div>
+      <ul class="lux-list">
+        <li>&#127969; Prime waterfront mansions & penthouses</li>
+        <li>&#127795; Villas with private pools & gardens</li>
+        <li>&#128205; Exclusive city center apartments</li>
+        <li>&#127981; Investment projects & luxury developments</li>
+        <li>&#127795; Farmhouses and rural estates</li>
+        <li>&#127963; Land for boutique hotels or private homes</li>
+      </ul>
+      <p style="font-size:1.07rem;color:#e1c97a;max-width:660px;margin:18px auto 0 auto;text-align:center;">
+        Antalya offers not just a home, but a statement of lifestyle and success.<br>
+        Let your next address be among the elite—where the Mediterranean sun meets timeless architecture and first-class amenities.
+      </p>
+    </section>
+    <section class="section">
+      <div class="section-title">Browse Our Luxury Portfolio</div>
+      <div class="properties-grid">
+        <div class="property-card">
+          <h3>Luxury Apartments</h3>
+          <p>Modern, sea-view, and city-center living</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/apartment" target="_blank">View Apartments</a>
+        </div>
+        <div class="property-card">
+          <h3>Elegant Houses</h3>
+          <p>Charming homes in tranquil settings</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/house" target="_blank">View Houses</a>
+        </div>
+        <div class="property-card">
+          <h3>Signature Villas</h3>
+          <p>Private pools, gardens, and panoramic views</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/villa" target="_blank">View Villas</a>
+        </div>
+        <div class="property-card">
+          <h3>Mansions & Estates</h3>
+          <p>Palatial homes for the ultra-elite</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/mansion" target="_blank">View Mansions</a>
+        </div>
+        <div class="property-card">
+          <h3>Farm Houses</h3>
+          <p>Peaceful rural retreats with land</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/farm-house" target="_blank">View Farm Houses</a>
+        </div>
+        <div class="property-card">
+          <h3>Holiday Homes</h3>
+          <p>Resort-style living for every season</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/holiday-home" target="_blank">View Holiday Homes</a>
+        </div>
+        <div class="property-card">
+          <h3>Investment Projects</h3>
+          <p>Off-plan, new developments, and branded residences</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/projects" target="_blank">View Projects</a>
+        </div>
+        <div class="property-card">
+          <h3>Prime Land</h3>
+          <p>Build your dream villa or boutique hotel</p>
+          <a href="https://turkishclassified.com/category/turkey-property-for-sale/land" target="_blank">View Land</a>
+        </div>
+      </div>
+    </section>
+    <section class="why-antalya">
+      <h2>Why Antalya for Luxury Property?</h2>
+      <ul>
+        <li>&#128161; <strong>Prestige:</strong> One of Europe’s top luxury destinations</li>
+        <li>&#127754; <strong>Views:</strong> Breathtaking Mediterranean and mountain panoramas</li>
+        <li>&#128176; <strong>Investment:</strong> High rental yields, strong capital growth</li>
+        <li>&#128640; <strong>Lifestyle:</strong> Marinas, golf, private beaches, and vibrant nightlife</li>
+        <li>&#128188; <strong>Business:</strong> International schools, hospitals, and business hubs</li>
+        <li>&#128694; <strong>Access:</strong> International airport with VIP services</li>
+        <li>&#128273; <strong>Security:</strong> Safe, gated communities and 24/7 protection</li>
+      </ul>
+    </section>
+    <section class="how-works">
+      <h2>Your Journey to Luxury Living</h2>
+      <ol>
+        <li><strong>Explore:</strong> Select from our handpicked collection of Antalya’s finest properties.</li>
+        <li><strong>Consult:</strong> Schedule a private viewing or virtual tour with our expert advisors.</li>
+        <li><strong>Negotiate:</strong> Benefit from discreet, professional transaction support—tailored to international buyers.</li>
+        <li><strong>Settle:</strong> Enjoy white-glove after-sale services, from legal to interior design.</li>
+        <li><strong>Live:</strong> Move in and start living the extraordinary Antalya lifestyle.</li>
+      </ol>
+    </section>
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>Can foreigners buy luxury property in Antalya?</strong><br>
+        Absolutely. Turkish law allows foreign nationals to own property, including premium real estate. We ensure a smooth, secure transaction and full legal guidance.
+      </div>
+      <div class="faq-item">
+        <strong>What is the process for purchasing high-end property?</strong><br>
+        After choosing a property, we help you with negotiations, legal checks, and paperwork. You get full transparency and VIP service at every step.
+      </div>
+      <div class="faq-item">
+        <strong>Are there exclusive off-market listings?</strong><br>
+        Yes. Contact us for private, unpublished listings and confidential deals tailored to your preferences.
+      </div>
+      <div class="faq-item">
+        <strong>Can I obtain residency in Turkey through property investment?</strong><br>
+        Yes. Properties above certain value thresholds may qualify you for Turkish residency or even citizenship. Ask us for the latest regulations.
+      </div>
+      <div class="faq-item">
+        <strong>Do you offer after-sale and concierge services?</strong><br>
+        Yes, we provide property management, rental assistance, legal services, renovation, and interior design—so you enjoy a seamless experience.
+      </div>
+    </section>
+    <div class="contact-box" id="contact">
+      <h2>Contact Your Antalya Luxury Specialist</h2>
+      <div class="contact-info">
+        <strong>Email:</strong> <a href="mailto:info@turkishclassified.com" style="color:var(--lux-gold-light);">info@turkishclassified.com</a><br>
+        <strong>WhatsApp / Phone:</strong> <a href="https://wa.me/905525959459" style="color:var(--lux-gold-light);" target="_blank">+90 552 59 59 4 59 2</a>
+      </div>
+      <div class="contact-links" style="margin-top: 9px;">
+        <a href="mailto:info@turkishclassified.com">&#128231; Email Us</a>
+        <a href="https://wa.me/905525959459" target="_blank">&#128241; WhatsApp</a>
+        <a href="tel:+905525959459">&#128222; Call</a>
+      </div>
+      <div style="margin-top:22px;font-size:1.07rem;">
+        <span style="color:var(--lux-gold);font-size:1.2rem;">&#10024;</span> Discreet, confidential, world-class service for international clients.
+      </div>
+    </div>
+  </div>
+  <footer>
+    &copy; 2025 Turkish Classified &nbsp;|&nbsp; Antalya Luxury Property &nbsp;|&nbsp; <a href="https://antalya-property.pages.dev
+" style="color:var(--lux-gold-light);">Antalya Homes</a> - <a href="https://turkeymedicals.com" style="color:var(--lux-gold-light);">Antalya Medical</a> 
+  </footer>
+</body>
+</html>
